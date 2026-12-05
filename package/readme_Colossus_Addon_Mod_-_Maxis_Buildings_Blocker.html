@@ -1,200 +1,47 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
-  <title>Colossus Addon Mod - Maxis Buildings Blocker</title>
-  <link rel="stylesheet" type="text/css" href="readme.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="refresh" content="0; url=https://camteam.github.io/docs/feature-guides/maxis-buildings-blocker/">
+<title>Colossus Addon Mod – Maxis Buildings Blocker 1.0.1</title>
+<link rel="canonical" href="https://camteam.github.io/docs/feature-guides/maxis-buildings-blocker/">
+<style>
+  :root { --bg: #f4f6f9; --card: #fff; --text: #1c2433; --muted: #5b6678; --border: #dbe1ea; --accent: #00838f; --accent-dark: #006064; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f141c; --card: #161d28; --text: #e4e9f1; --muted: #9aa6b8; --border: #2a3546; --accent: #26a6b2; --accent-dark: #4fc3cf; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: var(--bg); color: var(--text);
+         font: 16px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 560px; width: 100%; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 36px 32px; text-align: center; }
+  .eyebrow { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  h1 { margin: 6px 0 4px; font-size: 32px; line-height: 1.2; }
+  .version { margin: 0 0 20px; color: var(--muted); }
+  p { margin: 0 0 16px; }
+  .button { display: inline-block; margin: 8px 0 20px; padding: 12px 22px; border-radius: 8px; background: var(--accent); color: #fff;
+            font-weight: 700; text-decoration: none; }
+  .button:hover { background: var(--accent-dark); }
+  ul { list-style: none; margin: 0; padding: 16px 0 0; border-top: 1px solid var(--border); font-size: 14px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); font-size: 13px; margin: 18px 0 0; }
+</style>
 </head>
 <body>
-<div class="main">
-<div class="bannerfull">
-<h4>Colossus Addon Mod - Maxis Buildings Blocker&nbsp;(Version 1.0.1)</h4>
-</div>
-
-<div class="regtext">
-<p>The Colossus Addon Mod (CAM) replaces many Maxis civic, park, reward, utility and power buildings with its own
-versions. Without a blocker, the original Maxis buildings stay in the build menus next to the CAM ones, and players
-end up plopping the wrong building.</p>
-
-<p>The <strong>Maxis Buildings Blocker</strong> removes those <strong>67 Maxis buildings</strong> from the build
-menus completely. Only the CAM version of each building is left. Each blocked building keeps every other value
-unchanged; the blocker only removes the three properties that place it in a menu:</p>
-
-<ul>
-  <li><strong>Item Icon</strong> (0x8A2602B8): no button in the menu;</li>
-  <li><strong>Item Order</strong>: no position in the menu;</li>
-  <li><strong>Lot Resource Key</strong> (0xEA260589): the Maxis building no longer points to its Maxis lot, so the
-  lot cannot appear in the menus either.</li>
-</ul>
-
-<p>Two Maxis lots that would otherwise still show a second copy of a building, the <strong>Casino</strong>
-(0x6A482105) and the <strong>Opera House</strong> (0x2A4946FB), are also disabled.</p>
-
-<p><strong>Buildings already in your cities are not affected:</strong> existing Maxis buildings stay where they are
-and keep working. The blocker only changes what you can build from now on.</p>
-
-<p>This version replaces the <span style="font-style: italic;">CAM_Maxis_Buildings_Blocker.dat</span> included in
-SC4 System Integration Module (SIM) 4.0.1. With that file several Maxis buildings,
-the power plants among them, were still visible in the menus.</p>
-
-<p>Please note that this pack <strong><em>may</em></strong> receive updates in the near future. Do not redistribute
-without asking first, mostly as doing so would complicate efforts to properly maintain, update, and provide technical
-support for the pack.</p>
-
-<p><span style="color: rgb(204, 0, 0);">WARNING: From version 2.5 onward Colossus Addon Mod works only with the digital version (1.1.641) of SimCity 4 (Microsoft Windows and Linux only). If you run CAM 2.5 or later on systems other than those listed, the mod may malfunction and no support is provided.</span></p>
-</div>
-
-<div class="bannerfull"><a name="installation"></a>
-<h4>&nbsp;Installation</h4>
-</div>
-
-<div class="regtext">
-<p>This package is a simple .zip file. Just extract the <span style="font-style: italic;">900-overrides</span>
-folder to your My Documents\SimCity 4\Plugins directory (or equivalent, if you have a custom Plugins folder
-location). The blocker is installed as
-<span style="font-style: italic;">Plugins\900-overrides\CAM\1 Blocker\CAM_Maxis_Buildings_Blocker.dat</span>.</p>
-
-
-
-
-</div>
-
-<div class="bannerfull"><a name="dependencies"></a>
-<h4>&nbsp;Dependencies</h4>
-</div>
-
-<div class="regtext">
-<ul>
-  <li><a target="_blank" href="https://community.simtropolis.com/files/file/36978-sc4-system-integration-module-sim/">SC4 System Integration Module (SIM)</a> (version 4.0.1 or later)<br>
-  Provides the CAM copies of the blocked buildings. <strong>Without SIM the blocked buildings cannot be built at
-  all</strong>, so install the blocker only together with SIM.</li>
-</ul>
-<p>No DLL is required.</p>
-</div>
-
-<div class="bannerfull"><a name="list"></a>
-<h4>&nbsp;Blocked Maxis buildings</h4>
-</div>
-
-<div class="regtext">
-<p>Each Maxis building below is replaced in the menus by the CAM building with the ID in the last column.</p>
-<table class="tablemain" style="margin: auto;">
-<tbody>
-<tr class="toprow"><td>Maxis building</td><td class="centeralign">Maxis ID</td><td class="centeralign">CAM building ID</td></tr>
-<tr class="toprow"><td colspan="3">Civic (education, health, police, fire, jail) (17)</td></tr>
-<tr><td>CV10x24_SmallLibrary_0319</td><td class="centeralign">0x03190000</td><td class="centeralign">0xD3841676</td></tr>
-<tr class="tablerow-alt"><td>CV12x14_2engineStationHouse_0310</td><td class="centeralign">0x03100000</td><td class="centeralign">0x640875EE</td></tr>
-<tr><td>CV12x14_urgentcareclinic_0311</td><td class="centeralign">0x03110000</td><td class="centeralign">0x073D7BE2</td></tr>
-<tr class="tablerow-alt"><td>CV19x15_DeluxeFireStation_038E</td><td class="centeralign">0x038E0000</td><td class="centeralign">0xA3DB5600</td></tr>
-<tr><td>CV24x22_ScienceHistoryArtMuseum_031D</td><td class="centeralign">0x031D0000</td><td class="centeralign">0x835C93DA</td></tr>
-<tr class="tablerow-alt"><td>CV24X24_4carLocalPrecinct_030C</td><td class="centeralign">0x030C0000</td><td class="centeralign">0xD1CE0B65</td></tr>
-<tr><td>CV28x28_K-8SmallSchool_0314</td><td class="centeralign">0x03140000</td><td class="centeralign">0x6440BC0C</td></tr>
-<tr class="tablerow-alt"><td>CV32x28_36carLocalPrecinct_030F</td><td class="centeralign">0x030F0000</td><td class="centeralign">0x468FD65F</td></tr>
-<tr><td>CV32x32_4engineStationHouse_030B</td><td class="centeralign">0x030B0000</td><td class="centeralign">0xD7C564C4</td></tr>
-<tr class="tablerow-alt"><td>CV38x48_Jail_0337</td><td class="centeralign">0x03370000</td><td class="centeralign">0xA2B88DC7</td></tr>
-<tr><td>CV40x36_DeluxePrecinct_0386</td><td class="centeralign">0x03860000</td><td class="centeralign">0xACCCDC74</td></tr>
-<tr class="tablerow-alt"><td>CV44x44_CityCollege_031C</td><td class="centeralign">0x031C0000</td><td class="centeralign">0xE51F11DC</td></tr>
-<tr><td>CV44x44_LargeMedicalCenter_0313</td><td class="centeralign">0x03130000</td><td class="centeralign">0xBAF82E52</td></tr>
-<tr class="tablerow-alt"><td>CV48x48_larger_elementary_school_0385</td><td class="centeralign">0x03850000</td><td class="centeralign">0x7E728AD1</td></tr>
-<tr><td>CV56x28_9-12LargeSchool_0317</td><td class="centeralign">0x03170000</td><td class="centeralign">0x5DA1D007</td></tr>
-<tr class="tablerow-alt"><td>CV67x95_large-high-school_0389</td><td class="centeralign">0x03890000</td><td class="centeralign">0xC4B4329F</td></tr>
-<tr><td>CV9X7_PoliceKiosk_0388</td><td class="centeralign">0x03880000</td><td class="centeralign">0x5D621FE4</td></tr>
-<tr class="toprow"><td colspan="3">Parks (25)</td></tr>
-<tr><td>PZ11x9x11_Gazebo_1DDE</td><td class="centeralign">0x6A636337</td><td class="centeralign">0xED71D0A0</td></tr>
-<tr class="tablerow-alt"><td>PZ16x32x2_tennis-court_298F</td><td class="centeralign">0x298F0000</td><td class="centeralign">0x8ED460E1</td></tr>
-<tr><td>PZ17x9x15_RangerStation_1F34</td><td class="centeralign">0x1F340000</td><td class="centeralign">0xB7F078C3</td></tr>
-<tr class="tablerow-alt"><td>PZ1x1_Cement_4ab05a12</td><td class="centeralign">0x4AB05A12</td><td class="centeralign">0x420C6C28</td></tr>
-<tr><td>PZ1x1_Grass_4ab05a13</td><td class="centeralign">0x4AB05A13</td><td class="centeralign">0x213374F7</td></tr>
-<tr class="tablerow-alt"><td>PZ1x1_ParkBasketball1_8a635ad0</td><td class="centeralign">0x8A635AD0</td><td class="centeralign">0x04B40498</td></tr>
-<tr><td>PZ1x1_ParkFlowerGarden1_2a635ab0</td><td class="centeralign">0x2A635AB0</td><td class="centeralign">0x03A60593</td></tr>
-<tr class="tablerow-alt"><td>PZ1x1_ParkFlowerGarden2_2a635acf</td><td class="centeralign">0xEA8756CF</td><td class="centeralign">0x07C65B47</td></tr>
-<tr><td>PZ1x1_ParkFlowerGarden3_2a635ad0</td><td class="centeralign">0xEA8756D0</td><td class="centeralign">0x2A97E8B4</td></tr>
-<tr class="tablerow-alt"><td>PZ1x1_ParkGreens1_4a635a8a</td><td class="centeralign">0x4A635A8A</td><td class="centeralign">0xA48695F9</td></tr>
-<tr><td>PZ1x1_ParkGreens2_4a635a8b</td><td class="centeralign">0x4A635A8B</td><td class="centeralign">0x34DC0527</td></tr>
-<tr class="tablerow-alt"><td>PZ1x1_ParkGreens3_4a635a8c</td><td class="centeralign">0x4A635A8C</td><td class="centeralign">0x182F41EB</td></tr>
-<tr><td>PZ1x1_ParkPlayground1_6a636333</td><td class="centeralign">0x6A636333</td><td class="centeralign">0xB47406A3</td></tr>
-<tr class="tablerow-alt"><td>PZ1x1_ParkVictoryGarden1_0a635a90</td><td class="centeralign">0x0A635A90</td><td class="centeralign">0x18161EF7</td></tr>
-<tr><td>PZ1x1_ParkVictoryGarden2_0a635a91</td><td class="centeralign">0x0A635A91</td><td class="centeralign">0x4FB0D650</td></tr>
-<tr class="tablerow-alt"><td>PZ1x1_ParkVictoryGarden3_0a635a92</td><td class="centeralign">0x0A635A92</td><td class="centeralign">0xA3153319</td></tr>
-<tr><td>PZ1x1_ParkVictoryGarden4_0a635a93</td><td class="centeralign">0x0A635A93</td><td class="centeralign">0x3A563CED</td></tr>
-<tr class="tablerow-alt"><td>PZ1x1_Playground2_6a636334</td><td class="centeralign">0x6A636334</td><td class="centeralign">0xA615C441</td></tr>
-<tr><td>PZ1x1_Plaza1</td><td class="centeralign">0x4A635AD2</td><td class="centeralign">0x70BC7180</td></tr>
-<tr class="tablerow-alt"><td>PZ1x1_Plaza2</td><td class="centeralign">0x4A635AD3</td><td class="centeralign">0x9DE24D07</td></tr>
-<tr><td>PZ1x1_Plaza3</td><td class="centeralign">0x4A635AD4</td><td class="centeralign">0xCD68BB2E</td></tr>
-<tr class="tablerow-alt"><td>PZBaseball16x16x11_Backstop_1DBE</td><td class="centeralign">0x1DBE0000</td><td class="centeralign">0xCEBC4526</td></tr>
-<tr><td>PZPark3x6x5_Lifeguardtower_1DDD</td><td class="centeralign">0x1DDD0000</td><td class="centeralign">0x6387BEB8</td></tr>
-<tr class="tablerow-alt"><td>Pzskate1x1_skateboardpark1</td><td class="centeralign">0x6A636339</td><td class="centeralign">0x49B1163D</td></tr>
-<tr><td>Pzsoc3x8x3_goalpost_1E17</td><td class="centeralign">0x1E170000</td><td class="centeralign">0x7D4F6A2A</td></tr>
-<tr class="toprow"><td colspan="3">Rewards and landmarks (12)</td></tr>
-<tr><td>RW112x128_MnrLgStadium</td><td class="centeralign">0x03440000</td><td class="centeralign">0xA3B039BF</td></tr>
-<tr class="tablerow-alt"><td>RW144x128_MjrLgStadium</td><td class="centeralign">0x03280000</td><td class="centeralign">0xE227200C</td></tr>
-<tr><td>RW24x30_PrivateSchool2_0379</td><td class="centeralign">0x03790000</td><td class="centeralign">0x7234A17A</td></tr>
-<tr class="tablerow-alt"><td>RW24x30_PrivateSchool3_037A</td><td class="centeralign">0x037A0000</td><td class="centeralign">0x9267E7BE</td></tr>
-<tr><td>RW24x30_PrivateSchool_0318</td><td class="centeralign">0x03180000</td><td class="centeralign">0x4DFF21E0</td></tr>
-<tr class="tablerow-alt"><td>RW30x44_MainCityLibrary_031B</td><td class="centeralign">0x031B0000</td><td class="centeralign">0xE56B15D9</td></tr>
-<tr><td>RW36x50_DiseaseCtr_033F</td><td class="centeralign">0x033F0000</td><td class="centeralign">0xB2C16571</td></tr>
-<tr class="tablerow-alt"><td>RW42x38_MajorArtMuseum_033C</td><td class="centeralign">0x033C0000</td><td class="centeralign">0x6B4F4B2B</td></tr>
-<tr><td>RW44x28_UnivAdminTower_033D</td><td class="centeralign">0x033D0000</td><td class="centeralign">0xBAFDAF2C</td></tr>
-<tr class="tablerow-alt"><td>RW44x50_OperaHouse_032B</td><td class="centeralign">0x032B0000</td><td class="centeralign">0x12383A55</td></tr>
-<tr><td>RW64x64_Casino_033A</td><td class="centeralign">0x033A0000</td><td class="centeralign">0x6D0F1CD1</td></tr>
-<tr class="tablerow-alt"><td>RW64x64_Prison_0338</td><td class="centeralign">0x03380000</td><td class="centeralign">0x21483528</td></tr>
-<tr class="toprow"><td colspan="3">Power and recycling (9)</td></tr>
-<tr><td>Up26x8_WindPower_1F45</td><td class="centeralign">0x1F450000</td><td class="centeralign">0x024059E9</td></tr>
-<tr class="tablerow-alt"><td>Up44x32_Recycling Center_0368</td><td class="centeralign">0x03680000</td><td class="centeralign">0x9BAAB398</td></tr>
-<tr><td>Up64x64_CoalPowerPlant_1F4D</td><td class="centeralign">0x1F4D0000</td><td class="centeralign">0xE0C896CC</td></tr>
-<tr class="tablerow-alt"><td>Up64x64_NaturalGasPowerPlant_1F43</td><td class="centeralign">0x1F430000</td><td class="centeralign">0xC9FBC2CD</td></tr>
-<tr><td>Up64x64_OilPowerPlant_1F42</td><td class="centeralign">0x1F420000</td><td class="centeralign">0x46DF0D2F</td></tr>
-<tr class="tablerow-alt"><td>Up64x64_WastetoEnergy_1F47</td><td class="centeralign">0x1F470000</td><td class="centeralign">0x97F38E39</td></tr>
-<tr><td>Up64x80_NuclearPowerPlant_1F3F</td><td class="centeralign">0x1F3F0000</td><td class="centeralign">0x055D65AE</td></tr>
-<tr class="tablerow-alt"><td>Up80x80_HydrogenPowerPlant_1F46</td><td class="centeralign">0x1F460000</td><td class="centeralign">0x78A0F71A</td></tr>
-<tr><td>Up94x94_SolarPowerPlant_1F44</td><td class="centeralign">0x1F440000</td><td class="centeralign">0xB031EC3E</td></tr>
-<tr class="toprow"><td colspan="3">Water (4)</td></tr>
-<tr><td>Uw14x14_WaterPumpingStation_1F49</td><td class="centeralign">0x1F490000</td><td class="centeralign">0x45593173</td></tr>
-<tr class="tablerow-alt"><td>Uw15x15_WaterTower_1F4A</td><td class="centeralign">0x1F4A0000</td><td class="centeralign">0xFBAFF7CA</td></tr>
-<tr><td>Uw32x14_LargeWaterPumpingStation_0387</td><td class="centeralign">0x03870000</td><td class="centeralign">0x80903CE7</td></tr>
-<tr class="tablerow-alt"><td>Uw32x18_WaterPurificationPlant1_1F4B</td><td class="centeralign">0x1F4B0000</td><td class="centeralign">0x1083AE23</td></tr>
-</tbody>
-</table>
-
-<p><strong>Not blocked on purpose:</strong></p>
-<ul>
-  <li>the landmarks and reward buildings that the CAM overrides directly, with the same ID: there is nothing to
-  block, only the CAM version exists;</li>
-  <li>the transportation buildings and the marina, which have no CAM copy.</li>
-</ul>
-</div>
-
-<div class="bannerfull"><a name="uninstallation"></a>
-<h4>&nbsp;Uninstallation</h4>
-</div>
-
-<div class="regtext">
-<p>Delete the <span style="font-style: italic;">Plugins\900-overrides\CAM\1 Blocker</span> folder. The Maxis buildings
-come back in the menus the next time you start the game.</p>
-</div>
-
-<div class="bannerfull"><a name="credits"></a>
-<h4>&nbsp;Credits</h4>
-</div>
-
-<div class="regtext">
-<ul>
-  <li>Ulisse Wolf</li>
-  <li>The CAM Team</li>
-</ul>
-<p>This package was assembled by Ulisse Wolf.</p>
-
-<h5 class="leftheading">Special Thanks</h5>
-<p>Webmaster &amp; administration staff at SC4Evermore and Simtropolis.</p>
-<p>And to the community itself, we would also like to thank you for your support, making mods such as this possible
-too.</p>
-<p>And last but not least, a thanks for the Maxis individuals too, for the [paid] work that they did. ;-)</p>
-</div>
-
-<div class="footer">
-<p>&nbsp;&copy;2026 Simtropolis, and SC4Evermore</p>
-</div>
-
-</div>
+<main>
+  <p class="eyebrow">Colossus Addon Mod · SimCity 4</p>
+  <h1>Maxis Buildings Blocker</h1>
+  <p class="version">Version 1.0.1</p>
+  <p>The documentation of this mod is online. If it does not open by itself, use the button below.</p>
+  <a class="button" href="https://camteam.github.io/docs/feature-guides/maxis-buildings-blocker/">Open the Maxis Buildings Blocker guide</a>
+  <ul>
+    <li><a href="https://camteam.github.io/docs/getting-started/installing-the-maxis-buildings-blocker/">Installing the Maxis Buildings Blocker</a></li>
+    <li><a href="https://camteam.github.io/docs/tech-specs/maxis-buildings-blocker/blocker-data/">Blocker data (every blocked building)</a></li>
+    <li><a href="https://github.com/CAMTeam/Colossus-Addon-Mod-Maxis-Buildings-Blocker">Source code and issues on GitHub</a></li>
+  </ul>
+  <p class="muted">Released under the GNU Lesser General Public License v2.1.</p>
+</main>
 </body>
 </html>

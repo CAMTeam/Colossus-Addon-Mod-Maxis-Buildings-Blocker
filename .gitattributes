@@ -1,5 +1,4 @@
-# Keep the sources byte-exact. The files in package/ (readme with CRLF line breaks) are
-# shipped unchanged in the release.
+# Keep the sources byte-exact. The files in package/ are shipped unchanged in the release.
 *.txt     -text
 *.TGI     -text
 package/** -text

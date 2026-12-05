@@ -7,7 +7,8 @@ First release built from this repository by GitHub Actions.
 ### Changed
 
 - The release archive is built from the text sources and attested by GitHub Actions; the `.dat` file is the same as in 1.0.0, byte for byte.
-- The readme shows Version 1.0.1.
+- The readme in the archive is now a short page that opens the online documentation at
+  [camteam.github.io](https://camteam.github.io/docs/feature-guides/maxis-buildings-blocker/); `readme.css` is no longer included.
 
 ## 1.0.0
 

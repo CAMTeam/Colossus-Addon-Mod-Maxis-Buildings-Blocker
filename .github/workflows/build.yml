@@ -40,8 +40,7 @@ jobs:
         run: |
           for f in \
             "900-overrides/CAM/1 Blocker/CAM_Maxis_Buildings_Blocker.dat" \
-            "readme_Colossus_Addon_Mod_-_Maxis_Buildings_Blocker.html" \
-            "readme.css"; do
+            "readme_Colossus_Addon_Mod_-_Maxis_Buildings_Blocker.html"; do
             path="release-package/$FOLDER/$f"
             if [ ! -s "$path" ]; then
               echo "::error::$path is missing or empty"

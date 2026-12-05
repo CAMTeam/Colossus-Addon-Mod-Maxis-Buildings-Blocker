@@ -42,6 +42,8 @@ Buildings already in your cities are not affected: existing Maxis buildings stay
 
 This version replaces the `CAM_Maxis_Buildings_Blocker.dat` included in **SC4 System Integration Module (SIM) 4.0.1**, which still left several Maxis buildings, the power plants among them, visible in the menus.
 
+The player and modder documentation is online at **[camteam.github.io](https://camteam.github.io/docs/feature-guides/maxis-buildings-blocker/)**; the readme in the release archive opens it.
+
 This repository stores the content of the mod's `.dat` file as **plain text**, so every change can be reviewed, compared and tracked with Git instead of being hidden inside a binary package. The release archive is built automatically from these sources, with the same layout as the hand-made archive.
 
 ## How it works
@@ -190,8 +192,7 @@ The `.dat` file is stored as a folder with the same name, with one subfolder per
 │   ├── Exemplar/                         building and lot exemplars
 │   └── dbpf_index.txt                    header dates and entry order of the released file
 ├── package/                            → copied unchanged into the release archive
-│   ├── readme_Colossus_Addon_Mod_-_Maxis_Buildings_Blocker.html
-│   └── readme.css
+│   └── readme_Colossus_Addon_Mod_-_Maxis_Buildings_Blocker.html   opens the online documentation
 ├── tools/
 │   ├── build_dat.py                    builds the .dat file
 │   └── make_package.py                 assembles the release folder
@@ -278,8 +279,8 @@ The workflows in `.github/workflows` run only for the `master` branch:
   that are not in `master`, tags that do not match the [`VERSION`](VERSION) file and a release readme that does not
   show the same version. Then the reusable workflow of [sc4-dll-actions](https://github.com/memo33/sc4-dll-actions)
   builds `Colossus_Addon_Mod_-_Maxis_Buildings_Blocker_V_<version>.zip`, with the same layout as the hand-made
-  archive (`Colossus Addon Mod - Maxis Buildings Blocker (V <version>)/` with `900-overrides/`, the readme and
-  `readme.css`), attests the zip and the `.dat` file, and leaves them in a draft release.
+  archive (`Colossus Addon Mod - Maxis Buildings Blocker (V <version>)/` with `900-overrides/` and the readme),
+  attests the zip and the `.dat` file, and leaves them in a draft release.
 
 To release, bump `VERSION` and the version in `package/readme_Colossus_Addon_Mod_-_Maxis_Buildings_Blocker.html`,
 merge `staging` into `master`, then tag the merge commit and push the tag:
@@ -339,7 +340,7 @@ Delete the `Plugins\900-overrides\CAM\1 Blocker` folder. The Maxis buildings com
 Bug reports and suggestions are welcome through [Issues](../../issues). For changes:
 
 1. Fork the repository and create a branch from `staging`.
-2. Edit the text exemplars, keeping the `EQZT1###` format and the matching `.TGI` files. When you add or remove a building, update the table in the release readme too.
+2. Edit the text exemplars, keeping the `EQZT1###` format and the matching `.TGI` files. When you add or remove a building, update the tables of this README and of the [online documentation](https://github.com/CAMTeam/camteam.github.io) too.
 3. Run `python tools/build_dat.py` to make sure everything still builds, and test the result in game.
 4. Open a pull request against `staging` that describes what changes in the game and why.
 
