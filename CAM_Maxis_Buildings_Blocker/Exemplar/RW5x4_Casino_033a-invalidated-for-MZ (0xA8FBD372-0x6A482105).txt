@@ -1,0 +1,4 @@
+EQZT1###
+ParentCohort=Key:{0x00000000,0x00000000,0x00000000}
+PropCount=0x00000001
+0x00000020:{"Exemplar Name"}=String:1:{"RW5x4_Casino_033a-invalidated-for-MZ"}

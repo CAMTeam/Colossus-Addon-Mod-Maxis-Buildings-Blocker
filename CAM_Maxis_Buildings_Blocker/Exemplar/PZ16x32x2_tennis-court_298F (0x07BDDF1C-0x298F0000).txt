@@ -1,0 +1,27 @@
+EQZT1###
+ParentCohort=Key:{0x05342861,0x07BDDF1C,0x00000002}
+PropCount=0x00000018
+0x00000020:{"Exemplar Name"}=String:1:{"PZ16x32x2_tennis-court_298F"}
+0x099AFACD:{"Bulldoze Cost"}=Sint64:0:{0x000000000000000A}
+0x27812810:{"Occupant Size"}=Float32:3:{15.5,2,31.5}
+0x27812821:{"Resource Key Type 1"}=Uint32:3:{0x5AD0E817,0xBADB57F1,0x298F0000}
+0x27812832:{"Wealth"}=Uint8:0:{0x02}
+0x27812840:{"Demand Satisfied"}=Uint32:6:{0x00001810,0x00000FA0,0x00001820,0x00000FA0,0x00001830,0x00000FA0}
+0x27812850:{"Park Effect"}=Sint32:2:{0x0000001E,0x0000001E}
+0x27812851:{"Pollution at center"}=Sint32:4:{0x00000000,0x00000000,0x00000001,0x00000000}
+0x27812854:{"Power Consumed"}=Uint32:0:{0x00000000}
+0x29244DB5:{"Flammability"}=Uint8:0:{0x00}
+0x2A499F85:{"Query exemplar GUID"}=Uint32:0:{0x0A562A05}
+0x49BEDA31:{"MaxFireStage"}=Uint8:0:{0x00}
+0x49CAC341:{"Plop Cost"}=Sint64:0:{0x0000000000000082}
+0x4A89FCF3:{"Previewable"}=Bool:0:{True}
+0x68EE9764:{"Pollution radii"}=Float32:4:{0,1,0,0}
+0x6A95E503:{"Query as main building"}=Bool:0:{True}
+0x8A416A99:{"User Visible Name Key"}=Uint32:3:{0x2026960B,0x0A554AE0,0x8A89D31F}
+0xAA1DD396:{"OccupantGroups"}=Uint32:2:{0x00001005,0x00001006}
+0xAA1DD397:{"SFX:Query Sound"}=Uint32:0:{0xAA8B7D08}
+0xC8ED2D84:{"Water Consumed"}=Uint32:0:{0x00000000}
+0xC9B93A56:{"SFX:Default Plop Sound"}=Uint32:0:{0x4A5EC571}
+0xCA416AB5:{"Item Description Key"}=Uint32:3:{0x2026960B,0x0A554AE0,0x2A89D2B7}
+0xEA3209F8:{"Conditional Building"}=Bool:0:{False}
+0xEA54D286:{"Budget Item: Cost"}=Sint64:1:{0x000000000000000F}
