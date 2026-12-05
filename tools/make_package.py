@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Assemble the release folder of Colossus Addon Mod - Maxis Buildings Blocker.
 
-    python tools/make_package.py                  # -> release-package/Colossus Addon Mod - Maxis Buildings Blocker (V 1.0.0)/
+    python tools/make_package.py                  # -> release-package/Colossus Addon Mod - Maxis Buildings Blocker (V 1.0.1)/
     python tools/make_package.py -o out
     python tools/make_package.py --names          # print folder/archive names (key=value) and exit
 

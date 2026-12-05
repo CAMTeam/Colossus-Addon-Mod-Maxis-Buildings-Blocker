@@ -42,7 +42,7 @@ Buildings already in your cities are not affected: existing Maxis buildings stay
 
 This version replaces the `CAM_Maxis_Buildings_Blocker.dat` included in **SC4 System Integration Module (SIM) 4.0.1**, which still left several Maxis buildings, the power plants among them, visible in the menus.
 
-This repository stores the content of the mod's `.dat` file as **plain text**, so every change can be reviewed, compared and tracked with Git instead of being hidden inside a binary package. The release archive is built automatically from these sources and is identical to the hand-made archive.
+This repository stores the content of the mod's `.dat` file as **plain text**, so every change can be reviewed, compared and tracked with Git instead of being hidden inside a binary package. The release archive is built automatically from these sources, with the same layout as the hand-made archive.
 
 ## How it works
 
@@ -286,13 +286,13 @@ merge `staging` into `master`, then tag the merge commit and push the tag:
 
 ```sh
 git checkout master && git merge staging && git push origin master
-git tag v1.0.0 && git push origin v1.0.0
+git tag v1.0.1 && git push origin v1.0.1
 ```
 
 Anyone can check a download:
 
 ```sh
-gh attestation verify Colossus_Addon_Mod_-_Maxis_Buildings_Blocker_V_1.0.0.zip \
+gh attestation verify Colossus_Addon_Mod_-_Maxis_Buildings_Blocker_V_1.0.1.zip \
   --repo CAMTeam/Colossus-Addon-Mod-Maxis-Buildings-Blocker \
   --deny-self-hosted-runners --signer-repo memo33/sc4-dll-actions \
   --signer-digest c7aa3d2d748a9bd52a573a79f1f6ba78dde6f25f
