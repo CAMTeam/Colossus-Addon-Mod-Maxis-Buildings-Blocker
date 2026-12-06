@@ -1,5 +1,5 @@
 EQZT1###
-ParentCohort=Key:{0x05342861,0x07BDDF1C,0x00000001}
+ParentCohort=Key:{0x07BDDF1C,0x00000001,0x05342861}
 PropCount=0x00000025
 0x00000010:{"Exemplar Type"}=Uint32:0:{0x00000002}
 0x00000020:{"Exemplar Name"}=String:1:{"CV19x15_DeluxeFireStation_038E"}

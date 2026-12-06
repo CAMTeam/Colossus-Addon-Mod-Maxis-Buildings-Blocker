@@ -1,5 +1,5 @@
 EQZT1###
-ParentCohort=Key:{0x05342861,0x07BDDF1C,0x00000001}
+ParentCohort=Key:{0x07BDDF1C,0x00000001,0x05342861}
 PropCount=0x00000020
 0x00000020:{"Exemplar Name"}=String:1:{"RW64x64_Prison_0338"}
 0x099AFACD:{"Bulldoze Cost"}=Sint64:0:{0x0000000000004C2C}

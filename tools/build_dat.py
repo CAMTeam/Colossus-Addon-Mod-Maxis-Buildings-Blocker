@@ -7,6 +7,9 @@ Every entry is a file with a matching ``.TGI`` file (Type, Group, Instance on th
 * ``*.txt`` with type 0x2026960B        -> LTEXT (UTF-16)
 * any other file                        -> copied as-is (e.g. ``.lua``)
 
+In a text exemplar the ``ParentCohort=Key:{...}`` values are in Group, Instance, Type order
+(the order Reader uses); the binary exemplar stores them as Type, Group, Instance.
+
 Usage
 -----
     python tools/build_dat.py                         # build every .dat into ./build
@@ -73,9 +76,16 @@ def encode_exemplar(text, where):
     props = []
     for n, line in enumerate(lines[1:], start=2):
         if line.startswith("ParentCohort"):
-            parent = [parse_int(x) for x in re.findall(r"0x[0-9A-Fa-f]+", line)]
-            if len(parent) != 3:
-                raise BuildError(f"{where}:{n}: ParentCohort needs 3 values")
+            # Text exemplars list the parent cohort as Group, Instance, Type (as Reader writes
+            # it), while the binary exemplar stores Type, Group, Instance.
+            values = [parse_int(x) for x in re.findall(r"0x[0-9A-Fa-f]+", line)]
+            if len(values) != 3:
+                raise BuildError(f"{where}:{n}: ParentCohort needs 3 values (Group, Instance, Type)")
+            group, instance, ptype = values
+            if ptype not in (0, TYPE_COHORT) and group == TYPE_COHORT:
+                raise BuildError(f"{where}:{n}: ParentCohort looks like Type, Group, Instance; "
+                                 f"the text order is Group, Instance, Type")
+            parent = [ptype, group, instance]
             continue
         if line.startswith("PropCount"):
             declared = parse_int(line.split("=", 1)[1])

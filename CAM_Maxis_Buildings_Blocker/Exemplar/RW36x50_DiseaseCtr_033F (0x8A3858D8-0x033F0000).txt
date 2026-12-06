@@ -1,5 +1,5 @@
 EQZT1###
-ParentCohort=Key:{0x05342861,0x07BDDF1C,0x00000001}
+ParentCohort=Key:{0x07BDDF1C,0x00000001,0x05342861}
 PropCount=0x00000025
 0x00000020:{"Exemplar Name"}=String:1:{"RW36x50_DiseaseCtr_033F"}
 0x091B42A2:{"Hospital Coverage Radius"}=Float32:0:{5800}
