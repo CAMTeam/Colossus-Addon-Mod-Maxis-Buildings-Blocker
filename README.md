@@ -217,6 +217,8 @@ PropCount=0x00000001
 0x00000020:{"Exemplar Name"}=String:1:{"RW5x4_Casino_033a-invalidated-for-MZ"}
 ```
 
+`ParentCohort=Key:{...}` gives the parent cohort in **Group, Instance, Type** order, as Reader writes it (the binary exemplar stores it as Type, Group, Instance). The build script converts between the two and stops with an error if a file uses the Type, Group, Instance order.
+
 Each property line follows the pattern `0xPROPERTYID:{"Name"}=Type:Reps:{values}`, where `Reps` is `0` for a single value and the number of values for a list.
 
 - Property names come from [New_Properties.xml-patches](https://github.com/UlisseWolf/New_Properties.xml-patches).
@@ -287,13 +289,13 @@ merge `staging` into `master`, then tag the merge commit and push the tag:
 
 ```sh
 git checkout master && git merge staging && git push origin master
-git tag v1.0.1 && git push origin v1.0.1
+git tag v4.0.0 && git push origin v4.0.0
 ```
 
 Anyone can check a download:
 
 ```sh
-gh attestation verify Colossus_Addon_Mod_-_Maxis_Buildings_Blocker_V_1.0.1.zip \
+gh attestation verify Colossus_Addon_Mod_-_Maxis_Buildings_Blocker_V_4.0.0.zip \
   --repo CAMTeam/Colossus-Addon-Mod-Maxis-Buildings-Blocker \
   --deny-self-hosted-runners --signer-repo memo33/sc4-dll-actions \
   --signer-digest c7aa3d2d748a9bd52a573a79f1f6ba78dde6f25f
